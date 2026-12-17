@@ -413,6 +413,21 @@ function renderSearchResults(query) {
 }
 
 function selectPlaylist(playlistId) {
+  
+console.log("Playlist elements:", {
+    seekbarProgress: elements.seekbarProgress,
+    seekbarThumb: elements.seekbarThumb,
+    seekbar: elements.seekbar,
+    playlistSection: elements.playlistSection,
+    searchInput: elements.searchInput
+});
+
+
+
+
+
+
+  
   const playlist = state.playlists.find((candidate) => candidate.id === playlistId);
   if (!playlist) return;
   state.currentPlaylistId = playlist.id;
