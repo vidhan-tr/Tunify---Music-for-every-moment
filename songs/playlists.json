@@ -1,0 +1,86 @@
+{
+  "playlists": [
+    {
+      "id": "ncs",
+      "title": "Gaanaaaa",
+      "description": "songs for you",
+      "cover": "cover.jpg",
+      "tracks": [
+        { "file": "Deva Deva.mp3", "title": "Deva Deva" },
+        { "file": "Iqsh Risk.mp3", "title": "Iqsh Risk" },
+        { "file": "Na kajre ki Dhar.mp3", "title": "Na kajre ki Dhar" },
+        { "file": "Sajan Sajan.mp3", "title": "Sajan Sajan" },
+        { "file": "Ye Tune Kya Kiya.mp3", "title": "Ye Tune Kya Kiya" },
+        { "file": "Ay Hairathe.mp3", "title": "Ay Hairathe" },
+        { "file": "Ghar More.mp3", "title": "Ghar More" }
+      ]
+    },
+
+    {
+      "id": "cs",
+      "title": "Ghazal",
+      "description": "songs for you",
+      "cover": "cover.jpg",
+      "tracks": [
+        { "file": "Faasle_ Kaavish & Quratulain Balouch 128KBPS.mp3", "title": "Faalse" },
+        { "file": "Kyun Official Lyric Video _ Rekha Bhardwaj, Anurag Saikia, Raj Shekhar _ Mismatched Season 2 256KBPS.mp3", "title": "Kyun" },
+        { "file": "Talat Aziz _ Jagjit Singh Presents Talat Aziz 48KBPS.mp3", "title": "Talat Aziz" },
+        { "file": "vidssave.com Ae Re Sakhi X Folk Mashup - Moti Khan _ New Rajasthani Mashup Video 2025 _ T-Series Rajasthani 48KBPS.mp3", "title": "Ae Re Sakhi" },
+        { "file": "vidssave.com Bewajah 48KBPS.mp3", "title": "Bewajah" },
+        { "file": "vvidssave.com Chanaa Ve - Kunal Ganjawala (720p Full Video) 128KBPS.mp3", "title": "Chanaa Ve" },
+        { "file": "vidssave.com Coke Studio Season 11_ Piya Ghar Aaya_ Fareed Ayaz_ Abu Muhammad Qawwal and Brothers 128KBPS.mp3", "title": "Piya Ghar Aaya" },
+        { "file": "vidssave.com Coke Studio Season 12 _ Gulon Main Rang _ Ali Sethi 256KBPS.mp3", "title": "Gulon Main Rang" },
+        { "file": "vidssave.com Isharon Isharon Mein Dil Lenewale 4K _ Kashmir Ki Kali _ Mohammed Rafi _ Asha Bhosle _ Shammi Kapoor 48KBPS.mp3", "title": "Isharon Isharon Mein Dil Lenewale" },
+        
+        { "file": "vidssave.com Maine Tere Liye Lyrical Video Song _ मेने तेरे लिए  _ Mukesh _ Anand _ Rajesh Khanna _ Sunita Sanyal 128KBPS.mp3", "title": "मेने तेरे लिए" },
+        { "file": "vidssave.com Mehmaan Lyrics _ Sickflip _ Raitila Rajasthan _ From Mismatched Season 2 128KBPS.mp3", "title": "Mehmaan" },
+        { "file": "vidssave.com Phero Na Najariya 48KBPS.mp3", "title": "Phero Na Najariya" },
+        { "file": "vidssave.com Tu Hi Re (Lyrical Video) _ A. R. Rahman _ Hariharan, Kavita Krishnamurthy _ Revibe _ Hindi Songs 48KBPS.mp3", "title": "Tu Hi Re" }
+
+      ]
+    },
+    {
+       "id": "kcs",
+      "title": "Rockk",
+      "description": "songs for you",
+      "cover": "cover.jpg",
+      "tracks": [
+        { "file": "Desi Girl.mp4", "title": "Desi Girl" },
+        { "file": "Gallan Goodiyaan.mp3", "title": "Gallan Goodiyaan" },
+        { "file": "Ghagra.mp4", "title": "Ghagra" },
+        { "file": "London Thumakda.mp3", "title": "London Thumakda" },
+        { "file": "Lungi Dance.wav", "title": "Lungi Dance" },
+        { "file": "𝐊𝐚𝐥𝐚 𝐂𝐡𝐚𝐬𝐡𝐦𝐚.mp3", "title": "𝐊𝐚𝐥𝐚 𝐂𝐡𝐚𝐬𝐡𝐦𝐚" },
+        { "file": "Sadi Gali.mp4", "title": "Sadi Gali" }
+      ]
+
+
+
+
+
+    },
+    {
+       "id": "Bhajan",
+      "title": "Bhajan",
+      "description": "songs for you",
+      "cover": "cover.jpg",
+      "tracks": [
+        { "file": "Jaha Le Chaloge Wahi Mai Chalunga.mp3", "title": "Jaha Le Chaloge Wahi Mai Chalunga" },
+        { "file": "Parvati (Full Song) Jab Zid Pe Aa Gayi Parvati Hanuman Ansh Sadhu Tiwari Shobhinaw Satyaa.mp3", "title": "Parvati" },
+        { "file": "भजन रामा रामा रटते रटते बीती.mp3", "title": "भजन रामा रामा रटते रटते बीती" },
+        { "file": "Ye Chamak Ye Damak.mp3", "title": "Ye Chamak Ye Damak" }
+        
+      ]
+
+
+
+
+
+    }
+
+    
+
+
+    
+  ]
+}

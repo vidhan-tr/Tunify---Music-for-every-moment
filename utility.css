@@ -1,0 +1,88 @@
+.border{
+    border: 2px solid rgb(220, 72, 72);
+    margin: 3px;
+}
+
+
+.flex{
+    display: flex;
+}
+
+.justify-center{
+    justify-content: center;
+}
+
+.items-center{
+    align-items: center;
+}
+
+.bg-black{
+    background-color: black;
+    color: white;
+}
+
+.invert{
+    filter: invert(1);
+}
+
+.bg-grey{
+    background-color: #121212;
+}
+
+.rounded{
+    border-radius: 7px;
+}
+
+.m-1{
+    margin: 12px;
+}
+
+.p-1{
+    margin: 1px;
+}
+
+/* Custom Scrollbar
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+} */
+
+/* Track */
+::-webkit-scrollbar-track {
+    background: #121212;
+}
+
+/* Scrollbar Thumb */
+::-webkit-scrollbar-thumb {
+    background: #3a3a3a;
+    border-radius: 20px;
+    border: 2px solid #121212;
+    transition: background 0.3s ease;
+}
+
+/* Hover Effect */
+::-webkit-scrollbar-thumb:hover {
+    background: #1fdf64;
+}
+
+/* Active Scroll */
+::-webkit-scrollbar-thumb:active {
+    background: #1ed760;
+}
+
+/* Firefox */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #3a3a3a #121212;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar-button {
+    display: none;
+    width: 0;
+    height: 0;
+}
